@@ -1,6 +1,6 @@
 # References
 
-Sources cited across the module, grouped by part. Each topic file also lists the sources it uses at the end.
+Selected core sources for the module, grouped by part. Each topic file also lists the sources it uses at the end.
 
 ## Algorithms
 
@@ -9,7 +9,6 @@ Sources cited across the module, grouped by part. Each topic file also lists the
 - Bhargava, A. (2024). _Grokking Algorithms_ (2nd ed.), Ch. 1. Manning.
 - Harvard CS50x, Week 0 (Scratch) and Week 3 (Algorithms). https://cs50.harvard.edu/x/
 - Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). *Introduction to Algorithms* (4th ed.), chapter 3. MIT Press.
-- Harvard CS50x, week 3. https://cs50.harvard.edu/x/
 - Khan Academy. Binary search. https://www.khanacademy.org/computing/computer-science/algorithms/binary-search/v/binary-search
 - OpenDSA. "Mergesort Visualization." https://opendsa-server.cs.vt.edu/embed/mergesortAV
 - GeeksforGeeks. "0/1 Knapsack Problem." https://www.geeksforgeeks.org/0-1-knapsack-problem-dp-10/

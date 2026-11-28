@@ -29,10 +29,9 @@ The material is written for first-year students like most of our classmates with
 README.md                    // this overview
 content/
   00-module-outline.md       // learning outcomes and topic order
-  Markdown-Content-v1.0.md   // developed V1.0 content: arrays, linked lists, queues
   part1-algorithms/          // 1.1–1.6: algorithms, Big-O, searching, sorting, recursion, design strategies
   part2-data-structures/     // 2.1–2.5: arrays, lists, stacks, queues, hash tables, trees, graphs
-  part3-connectionist-ai/    // 3.1–3.6: neurons, perceptron, layers, learning, training, deep learning
+  part3-connectionist-ai/    // 3.1–3.7: neurons, perceptron, layers, learning, training, deep learning, adversarial examples
   references.md              // sources for the whole module
   assets/images/             // diagrams and figures used by the topics
 ```
@@ -41,10 +40,10 @@ content/
 
 ## Current progress
 
-All 17 topics are developed. Each one has learning outcomes, explanations of its terms, a worked example with concrete numbers, learner questions with checked answers, and references. Every topic also includes at least one task that asks for a trace, a prediction, a comparison or an error to be found, not only recall.
+All 18 topics are developed. Each one has learning outcomes, explanations of its terms, a worked example, learner questions with checked answers, and references. Every topic also includes at least one task that asks for a trace, a prediction, a comparison or an error to be found, not only recall.
 
 - Part 1: algorithms, Big-O, searching, sorting, recursion and design strategies.
 - Part 2: arrays, linked lists, stacks, queues, hash tables, trees, heaps and graphs.
-- Part 3: rules and learning, the perceptron, layers, how networks learn, training in practice, and deep learning today.
+- Part 3: rules and learning, the perceptron, layers, how networks learn, training in practice, deep learning today, and adversarial examples.
 
-What remains is the Stage 2 delivery work: the study guide with its test bank, the slides, the video tutorials and the mini lecture.
+Stage 2 delivered the study guide, the slides, the video tutorials and the mini lecture. Stage 3 finalises this Markdown content.
