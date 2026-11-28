@@ -3,6 +3,12 @@
 - **Track: Algorithms, Data Structures & Connectionist AI**
 - **Class: Foundations of CS & AI - 2026–27**
 
+## Final version
+
+**Stage 3 Final Markdown — 2026-11-28.** This README, the 18 topic files in `content/`, the module outline and references, and the images in `content/assets/images/` form the final Markdown snapshot.
+
+Repository: https://github.com/israelmanzi/AI_LAB_PROJECT_BIT
+
 ## Team
 
 | Name     | Student ID | GitHub        |
